@@ -10,11 +10,11 @@ Ingénieur indépendant. Je conçois, déploie et sécurise des systèmes logici
 
 #### Projets open source
 
-**[netvolution-studio](https://github.com/netvolutionfr/netvolution-studio)**: un éditeur visuel de bureau pour construire des sites vitrines et les publier en sites statiques, sans WordPress. Tauri, React, Astro. macOS, Windows, Linux. Licence Apache 2.0.
+**[netvolution-studio](https://github.com/stanishumez/netvolution-studio)**: un éditeur visuel de bureau pour construire des sites vitrines et les publier en sites statiques, sans WordPress. Tauri, React, Astro. macOS, Windows, Linux. Licence Apache 2.0.
 
-**[qcmweb](https://github.com/netvolutionfr/qcmweb)**: une plateforme d'évaluation par QCM qui n'héberge aucune donnée nominative : le serveur ne connaît que des jetons, et les noms restent sur le poste de l'enseignant. Un agent IA rédige les sujets par une interface MCP, l'enseignant les valide et les publie. Rust. Licence MIT. En cours : le parcours complet fonctionne, mais l'outil n'a pas encore servi en classe.
+**[qcmweb](https://github.com/stanishumez/qcmweb)**: une plateforme d'évaluation par QCM qui n'héberge aucune donnée nominative : le serveur ne connaît que des jetons, et les noms restent sur le poste de l'enseignant. Un agent IA rédige les sujets par une interface MCP, l'enseignant les valide et les publie. Rust. Licence MIT. En cours : le parcours complet fonctionne, mais l'outil n'a pas encore servi en classe.
 
-**Voyages scolaires** ([API](https://github.com/netvolutionfr/voyages-scolaires) · [interface](https://github.com/netvolutionfr/voyages-front)): la gestion des inscriptions et des documents d'un voyage scolaire. Connexion uniquement par passkeys (WebAuthn), fichiers sur un stockage S3 auto-hébergé (MinIO). Spring Boot et PostgreSQL d'un côté, React et Refine de l'autre. Licence Apache 2.0.
+**Voyages scolaires** ([API](https://github.com/stanishumez/voyages-scolaires) · [interface](https://github.com/stanishumez/voyages-front)): la gestion des inscriptions et des documents d'un voyage scolaire. Connexion uniquement par passkeys (WebAuthn), fichiers sur un stockage S3 auto-hébergé (MinIO). Spring Boot et PostgreSQL d'un côté, React et Refine de l'autre. Licence Apache 2.0.
 
 #### Ailleurs
 
